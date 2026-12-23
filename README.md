@@ -1,49 +1,49 @@
 # Chaitanya Mehra | Product Management Portfolio
 
-I'm an early-career product professional interested in building useful, user-focused products. My experience includes working with product, design, engineering, QA and business teams in travel technology.
+Early-career product manager with a Computer Science degree. I have worked on product teams in travel technology and health and wellness, writing requirements, scoping MVPs and working with engineering, QA and business teams.
 
-This repository brings together selected product work: product requirement documents, product research, case studies and independent projects.
+**Looking for:** APM, Product Manager, Product Analyst and Product Intern roles, with a particular interest in AI-powered products.
 
-## What you'll find here
+[LinkedIn](https://linkedin.com/in/chaitanya0720) · [Email](mailto:ckmehra1946@gmail.com) · [GitHub](https://github.com/chaitanya0720)
 
-- **PRDs and product specifications** — problem statements, user flows, requirements, edge cases and acceptance criteria.
-- **Product research** — competitor reviews, user problems, market observations and feature research.
-- **Case studies** — how I approach product problems, evaluate solutions and think through trade-offs.
-- **Independent projects** — product ideas and experiments developed outside my work experience.
+## Start here
+
+| Work | Type | What it shows |
+|---|---|---|
+| [Kitabo: used-textbook marketplace](case-studies/01-kitabo-used-books.md) | Take-home assignment, 2026 | Scoping, user focus, marketplace trust, metrics |
+| [Period tracking MVP](case-studies/02-period-tracking-mvp.md) | Team work at Healthletics, 2025 | User research, competitor analysis, MVP cuts |
+| [Digital prescriptions for hospitals](case-studies/03-digital-prescription.md) | Take-home assignment, 2025 | Requirement discovery, multiple user roles, North Star metric |
+| [Student community dashboard](case-studies/04-student-community.md) | Feature proposal, 2025 | Hypothesis, trade-offs, risks |
+| [Onboarding for an AI tool suite](case-studies/05-ai-tools-onboarding.md) | Feature proposal, 2025 | Journey mapping, activation and retention metrics |
+| [LLM-assisted price dispute checks](ai-product-work/price-dispute-verification.md) | Work summary, FabHotels / TravelPlus | LLM feature scoping, operations workflow |
+
+Proposals and assignments are concepts. They were not launched.
 
 ## Experience
 
-### Product Intern — FabHotels / TravelPlus
-*June 2025 – March 2026*
+| Role | Dates | Focus |
+|---|---|---|
+| [Product Management Intern, FabHotels / TravelPlus](experience/fabhotels-travelplus.md) | Jun 2025 to Mar 2026 | B2B and B2C travel: billing tools, funnels, A/B tests, UAT |
+| [Product Management Intern, Healthletics Lifestyle](experience/healthletics.md) | Feb 2025 to May 2025 | Consumer health: research, MVP scoping, PRDs, wireframes |
 
-Worked on B2B and B2C travel-product workflows, collaborating with product, engineering, QA and business stakeholders.
+**Education:** B.E. Computer Science, Chandigarh University, May 2025 (CGPA 7.03/10)
 
-Areas I worked on included:
-- Writing and refining PRDs and feature requirements.
-- Supporting user acceptance and product acceptance testing.
-- Reviewing search-to-book and payment funnels using product analytics.
-- Working with QA and engineering on cab booking and billing workflows.
-- Exploring an LLM-assisted validation workflow for OTA price overrides.
+## How I approach a product problem
 
-## Product skills and tools
+1. State who has the problem and what it costs them.
+2. Look at how they solve it today, including competing products.
+3. Cut the scope with MoSCoW and say what is left out.
+4. Define how success would be measured before building.
 
-- Product requirements and documentation
-- User journey and workflow analysis
-- Product research and competitor analysis
-- UAT, issue tracking and stakeholder coordination
-- Funnel analysis and experimentation
-- ClickUp, Mixpanel and Amplitude
+## Skills and tools
 
-## Selected work
+- **Shown in the case studies:** problem framing, personas and user stories, competitor analysis, MVP scoping, user flows, success metrics
+- **Used at work:** PRDs, backlog grooming, UAT, funnel analysis, A/B testing, stakeholder coordination
+- **Tools:** Mixpanel, Amplitude, Figma, ClickUp
+- **Technical base:** Python, SQL, API and system logic
 
-I am adding selected documents and case studies to this repository. Until then, you can find my existing work in my [Google Drive portfolio](ADD_YOUR_GOOGLE_DRIVE_LINK_HERE).
+See [skills with evidence](about/skills-and-tools.md) and [how my work has developed](about/professional-growth.md).
 
-> Replace the link above with the shareable link to your portfolio folder before sharing this repository.
+## More
 
-## How I approach product work
-
-I start by understanding the user and the problem, then map the current experience, define what should change, and work with the relevant teams to validate the solution.
-
-## Contact
-
-- GitHub: [@chaitanya0720](https://github.com/chaitanya0720)
+[Profile](about/professional-profile.md) · [AI product work](ai-product-work/README.md) · [Academic projects and patent](projects/README.md)

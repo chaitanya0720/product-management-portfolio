@@ -1,5 +1,5 @@
-# Product research
+# Research
 
-This folder will contain selected competitor analysis, user research, market observations and feature research.
-
-Research will distinguish between direct user feedback, secondary research and assumptions. Personal or confidential information will not be included.
+Research appears inside the case studies it informed:
+- [Period tracking: survey, personas, four competitor apps](../case-studies/02-period-tracking-mvp.md)
+- [Community dashboard: four community platforms](../case-studies/04-student-community.md)

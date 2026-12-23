@@ -1,5 +1,10 @@
-# Independent projects
+# Projects
 
-This folder will contain product ideas, prototypes and self-initiated projects.
+## Academic and independent
+| Project | Summary |
+|---|---|
+| IoT in supply chain (2024) | Co-authored conference presentation with five others on using real-time IoT data to improve supply chain visibility. |
+| Smart toll payment | Patent application 202211055163, published (not granted). |
 
-Each project will state its purpose, intended users, current stage and what I personally contributed. Ideas will not be presented as launched products unless they have actually shipped.
+## Other product exercises
+Concept work on a campus food delivery app, a campus mess and wallet system, a fintech rewards teardown and a diabetes management feature may be added after their research figures are checked.
